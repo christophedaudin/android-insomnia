@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Insomnia</string>
+    <string name="tile_label">Insomnia</string>
+
+    <string name="title">Insomnia</string>
+    <string name="subtitle">Periodic wake pulses for this Galaxy Note 9</string>
+
+    <string name="switch_label">Periodic wake</string>
+    <string name="switch_hint">When on, the phone is woken briefly on schedule and no notification sound is made.</string>
+
+    <string name="mode_section">Wake method</string>
+    <string name="mode_screen">Pulse the screen</string>
+    <string name="mode_cpu">CPU wake only</string>
+
+    <string name="interval_label">Interval (minutes)</string>
+    <string name="pulse_label">Pulse duration (seconds)</string>
+    <string name="action_apply">Apply settings</string>
+
+    <string name="error_interval">Enter a whole number from 1 to 1440</string>
+    <string name="error_pulse">Enter a whole number from 1 to 5</string>
+
+    <string name="status_title">Status</string>
+    <string name="status_summary_off">Off</string>
+    <string name="status_summary_on_screen">On - screen pulse every %1$d min for %2$d s</string>
+    <string name="status_summary_on_cpu">On - CPU wake every %1$d min for %2$d s</string>
+    <string name="next_pulse_off">Next pulse: not scheduled</string>
+    <string name="next_pulse_scheduling">Next pulse: scheduling&#8230;</string>
+    <string name="next_pulse">Next pulse: %1$s</string>
+    <string name="last_pulse_none">Last pulse: none yet</string>
+    <string name="last_pulse">Last pulse: %1$s</string>
+    <string name="last_result_none">Last result: none yet</string>
+    <string name="last_result">Last result: %1$s</string>
+
+    <string name="setup_title">Setup</string>
+    <string name="setup_battery_title">Battery optimization</string>
+    <string name="setup_battery_ok">Exempt</string>
+    <string name="setup_battery_missing">Not exempt - required for reliable wakeups</string>
+    <string name="setup_admin_title">Device Admin</string>
+    <string name="setup_admin_ok">Active</string>
+    <string name="setup_admin_missing">Not active - required for automatic screen-off</string>
+    <string name="setup_overlay_title">Display over other apps</string>
+    <string name="setup_overlay_ok">Granted - fallback available</string>
+    <string name="setup_overlay_missing">Not granted - optional fallback</string>
+    <string name="setup_samsung_note">For One UI reliability, also open Settings, then Device care (or Battery and device care), Battery, Background usage limits, and remove Insomnia from Sleeping apps.</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="action_request">Request</string>
+    <string name="action_activate">Activate</string>
+    <string name="action_deactivate">Deactivate</string>
+    <string name="action_grant">Grant</string>
+
+    <string name="test_title">Test</string>
+    <string name="test_button">Test in 5 seconds</string>
+    <string name="test_hint">Tap the button, then immediately lock the phone with the power button. The test pulse runs five seconds later. The screen must be off, locked, and the phone must not be in a call.</string>
+
+    <string name="tile_title">Quick panel tile</string>
+    <string name="tile_hint">Open the quick panel, tap Edit, and drag Insomnia into the active tiles. Once setup is complete, the tile switches periodic wake on and off directly.</string>
+
+    <string name="toast_settings_applied">Settings applied</string>
+    <string name="toast_setup_needed">Finish setup first: %1$s</string>
+    <string name="toast_enable_failed">Could not start the wake service</string>
+    <string name="toast_admin_required_before_switch">Activate Device Admin before switching to screen pulse while periodic wake is on</string>
+    <string name="toast_admin_required_for_test">Activate Device Admin before testing screen pulse</string>
+    <string name="toast_test_scheduled">Lock the phone now. Test pulse in 5 seconds.</string>
+    <string name="toast_admin_lost">Device Admin was removed, so periodic wake was turned off</string>
+    <string name="toast_admin_deactivated">Device Admin deactivated</string>
+    <string name="toast_admin_deactivate_failed">Could not deactivate Device Admin</string>
+    <string name="toast_admin_settings_missing">Device Admin settings are unavailable</string>
+    <string name="toast_settings_unavailable">Required settings screen is unavailable</string>
+
+    <string name="setup_issue_battery">allow battery exemption</string>
+    <string name="setup_issue_admin">activate Device Admin</string>
+
+    <string name="dialog_deactivate_admin_title">Deactivate Device Admin?</string>
+    <string name="dialog_deactivate_admin_message">Insomnia will no longer be able to turn the screen back off after a pulse. Screen mode will be turned off if it is active.</string>
+
+    <string name="admin_label">Insomnia screen lock</string>
+    <string name="admin_description">Allows Insomnia to turn the screen back off after each periodic wake pulse.</string>
+    <string name="admin_add_explanation">Insomnia needs the force-lock policy only to turn the screen back off after each brief wake pulse. It does not lock or erase data.</string>
+
+    <string name="tile_subtitle_on">On - every %1$d min</string>
+    <string name="tile_subtitle_off">Off</string>
+    <string name="tile_setup_toast">Finish setup in Insomnia</string>
+
+    <string name="notification_channel_name">Insomnia status</string>
+    <string name="notification_channel_description">Shows whether periodic wake is active</string>
+    <string name="notification_title_on">Insomnia is on</string>
+    <string name="notification_title_test">Insomnia test pulse</string>
+    <string name="notification_text_screen">Next %1$s - screen pulse every %2$d min</string>
+    <string name="notification_text_cpu">Next %1$s - CPU wake every %2$d min</string>
+    <string name="notification_text_test">Performing a test wake pulse</string>
+    <string name="notification_next_unknown">scheduling</string>
+
+    <string name="result_screen_locked">Screen pulsed for %1$d s and locked</string>
+    <string name="result_screen_left_on">Screen pulsed for %1$d s but could not be locked</string>
+    <string name="result_screen_left_unlocked">Screen pulsed for %1$d s and left on because the phone was unlocked</string>
+    <string name="result_screen_already_off">Screen pulsed for %1$d s and is now off</string>
+    <string name="result_cpu">CPU held awake for %1$d s</string>
+    <string name="result_skipped_busy">Skipped - previous pulse still running</string>
+    <string name="result_skipped_screen_on">Skipped - screen was already on</string>
+    <string name="result_skipped_not_locked">Skipped - screen was off but the phone was not locked</string>
+    <string name="result_skipped_in_call">Skipped - call in progress</string>
+    <string name="result_failed_admin">Failed - Device Admin is not active</string>
+    <string name="result_failed_screen">Failed - screen did not wake</string>
+    <string name="result_failed_wakelock">Failed - could not acquire wake lock</string>
+</resources>
